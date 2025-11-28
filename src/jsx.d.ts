@@ -1,4 +1,4 @@
-import type { DidactElement } from "./Didact.ts";
+import type { DidactElement, DidactNode } from "./Didact/types";
 
 type PropsFor<Tag extends keyof HTMLElementTagNameMap> = Partial<
   HTMLElementTagNameMap[Tag]

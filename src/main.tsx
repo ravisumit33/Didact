@@ -1,4 +1,4 @@
-import Didact from "./Didact.ts";
+import Didact from "./Didact";
 import "./index.css";
 import App from "./App.tsx";
 
